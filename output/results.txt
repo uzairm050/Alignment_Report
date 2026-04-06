@@ -1,0 +1,164 @@
+============================================================
+  Needleman-Wunsch Global Alignment -- Naive Recursive
+============================================================
+  Seq A : GATTACA
+  Seq B : GCATGCU
+  Match=1  Mismatch=-1  Gap=-2
+
+  Scoring Matrix (D):
+
+         -     G     C     A     T     G     C     U  
+  -      0    -2    -4    -6    -8   -10   -12   -14  
+  G     -2     1    -1    -3    -5    -7    -9   -11  
+  A     -4    -1     0     0    -2    -4    -6    -8  
+  T     -6    -3    -2    -1     1    -1    -3    -5  
+  T     -8    -5    -4    -3     0     0    -2    -4  
+  A    -10    -7    -6    -3    -2    -1    -1    -3  
+  C    -12    -9    -6    -5    -4    -3     0    -2  
+  A    -14   -11    -8    -5    -6    -5    -2    -1  
+
+  --- METHOD 1: NAIVE RECURSIVE ---
+  Score : -1
+
+  Seq A : GATTACA
+          |..|.|.
+  Seq B : GCATGCU
+============================================================
+
+============================================================
+  Needleman-Wunsch Global Alignment -- Top-Down Memoization
+============================================================
+  Seq A : GATTACA
+  Seq B : GCATGCU
+  Match=1  Mismatch=-1  Gap=-2
+
+  Scoring Matrix (D):
+
+         -     G     C     A     T     G     C     U  
+  -      0    -2    -4    -6    -8   -10   -12   -14  
+  G     -2     1    -1    -3    -5    -7    -9   -11  
+  A     -4    -1     0     0    -2    -4    -6    -8  
+  T     -6    -3    -2    -1     1    -1    -3    -5  
+  T     -8    -5    -4    -3     0     0    -2    -4  
+  A    -10    -7    -6    -3    -2    -1    -1    -3  
+  C    -12    -9    -6    -5    -4    -3     0    -2  
+  A    -14   -11    -8    -5    -6    -5    -2    -1  
+
+  --- METHOD 2: TOP-DOWN MEMOIZATION ---
+  Score : -1
+
+  Seq A : GATTACA
+          |..|.|.
+  Seq B : GCATGCU
+============================================================
+
+============================================================
+  Needleman-Wunsch Global Alignment -- Bottom-Up Tabulation
+============================================================
+  Seq A : GATTACA
+  Seq B : GCATGCU
+  Match=1  Mismatch=-1  Gap=-2
+
+  Scoring Matrix (D):
+
+         -     G     C     A     T     G     C     U  
+  -      0    -2    -4    -6    -8   -10   -12   -14  
+  G     -2     1    -1    -3    -5    -7    -9   -11  
+  A     -4    -1     0     0    -2    -4    -6    -8  
+  T     -6    -3    -2    -1     1    -1    -3    -5  
+  T     -8    -5    -4    -3     0     0    -2    -4  
+  A    -10    -7    -6    -3    -2    -1    -1    -3  
+  C    -12    -9    -6    -5    -4    -3     0    -2  
+  A    -14   -11    -8    -5    -6    -5    -2    -1  
+
+  --- METHOD 3: BOTTOM-UP TABULATION ---
+  Score : -1
+
+  Seq A : GATTACA
+          |..|.|.
+  Seq B : GCATGCU
+============================================================
+
+============================================================
+  Smith-Waterman Local Alignment -- Naive Recursive
+============================================================
+  Seq A : GATTACA
+  Seq B : GCATGCU
+  Match=1  Mismatch=-1  Gap=-2  Floor=0
+
+  Scoring Matrix (H):
+
+         -     G     C     A     T     G     C     U  
+  -      0     0     0     0     0     0     0     0  
+  G      0     1     0     0     0     1     0     0  
+  A      0     0     0     1     0     0     0     0  
+  T      0     0     0     0     2     0     0     0  
+  T      0     0     0     0     1     1     0     0  
+  A      0     0     0     1     0     0     0     0  
+  C      0     0     1     0     0     0     1     0  
+  A      0     0     0     2     0     0     0     0  
+
+  --- METHOD 1: NAIVE RECURSIVE (LOCAL) ---
+  Max Score        : 2
+  Traceback Start  : H[3][4]
+
+  Seq A : AT
+          ||
+  Seq B : AT
+============================================================
+
+============================================================
+  Smith-Waterman Local Alignment -- Top-Down Memoization
+============================================================
+  Seq A : GATTACA
+  Seq B : GCATGCU
+  Match=1  Mismatch=-1  Gap=-2  Floor=0
+
+  Scoring Matrix (H):
+
+         -     G     C     A     T     G     C     U  
+  -      0     0     0     0     0     0     0     0  
+  G      0     1     0     0     0     1     0     0  
+  A      0     0     0     1     0     0     0     0  
+  T      0     0     0     0     2     0     0     0  
+  T      0     0     0     0     1     1     0     0  
+  A      0     0     0     1     0     0     0     0  
+  C      0     0     1     0     0     0     1     0  
+  A      0     0     0     2     0     0     0     0  
+
+  --- METHOD 2: TOP-DOWN MEMOIZATION (LOCAL) ---
+  Max Score        : 2
+  Traceback Start  : H[3][4]
+
+  Seq A : AT
+          ||
+  Seq B : AT
+============================================================
+
+============================================================
+  Smith-Waterman Local Alignment -- Bottom-Up Tabulation
+============================================================
+  Seq A : GATTACA
+  Seq B : GCATGCU
+  Match=1  Mismatch=-1  Gap=-2  Floor=0
+
+  Scoring Matrix (H):
+
+         -     G     C     A     T     G     C     U  
+  -      0     0     0     0     0     0     0     0  
+  G      0     1     0     0     0     1     0     0  
+  A      0     0     0     1     0     0     0     0  
+  T      0     0     0     0     2     0     0     0  
+  T      0     0     0     0     1     1     0     0  
+  A      0     0     0     1     0     0     0     0  
+  C      0     0     1     0     0     0     1     0  
+  A      0     0     0     2     0     0     0     0  
+
+  --- METHOD 3: BOTTOM-UP TABULATION (LOCAL) ---
+  Max Score        : 2
+  Traceback Start  : H[3][4]
+
+  Seq A : AT
+          ||
+  Seq B : AT
+============================================================
